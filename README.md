@@ -2,6 +2,10 @@
 
 # Laravel Go Metrics Matomo
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-metrics-matomo?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-metrics-matomo/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-metrics-matomo/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-metrics-matomo/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-metrics-matomo?style=flat-square)](LICENSE.md)
+
 [Matomo](https://matomo.org) Reporting API client for [Laravel for Go](https://go.laravel.com). Fetch visit summaries, pages, referrers, locations, devices, events, goals and live visitors, or run any Reporting API method. Works with Matomo Cloud and self-hosted Matomo.
 
 The credentials are stored in the database with [laravel-go-settings](https://github.com/jeffersongoncalves/laravel-go-settings), in the same rows as the PHP package (group `metrics-matomo`).
